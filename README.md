@@ -35,7 +35,7 @@ The model finds most customers who leave, which is useful when missing a leaver 
 | `report/report.pdf` | Project report |
 
 ## Notebook
-The Telco notebook is not included yet. Add the notebook for this project here before publishing.
+The full analysis is in `telco_churn_prediction.ipynb`.
 
 ## Data
 The dataset is not redistributed here. Download the IBM Telco Customer Churn CSV (available on Kaggle) and place it where the notebook expects it.
